@@ -4,4 +4,4 @@ Welcome to the AkyuiUnity wiki!
 
 ## AkyuiUnity.Xd
 
-- [Xd未対応項目]
+- [[Xd未対応項目]]
