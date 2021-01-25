@@ -2,10 +2,6 @@
 
 ### Mask Group
 
-### Character Spacing, Line Spacing
-
-- TextMeshProで対応できる箇所はする
-
 ### Horizontal & Vertical Scroll
 
 ## 保留
