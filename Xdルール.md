@@ -18,6 +18,10 @@
 
 ## Parameter
 
+### `@Placeholder`
+
+- 画像はエクスポートせず、位置だけを再現する
+
 ### `@MultiItems`
 
 - ScrollのついたGroupにのみ有効
